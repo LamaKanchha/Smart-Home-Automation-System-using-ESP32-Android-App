@@ -1,0 +1,12 @@
+**/secrets.h
+**/local.properties
+**/build/
+.gradle/
+.idea/
+*.iml
+*.jks
+*.keystore
+*.apk
+*.aab
+.env*
+.DS_Store
