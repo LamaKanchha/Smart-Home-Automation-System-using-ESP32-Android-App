@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">SmartHomeApp</string>
+    <string name="temperature_default">Temperature: -- °C</string>
+    <string name="humidity_default">Humidity: -- %</string>
+    <string name="water_status_not_detected">Water Status: Not Detected</string>
+    <string name="water_detected">Water Detected</string>
+    <string name="water_not_detected">Water Not Detected</string>
+    <string name="water_status_unknown">Water Status Unknown</string>
+    <string name="door_locked">Door: Locked</string>
+    <string name="door_unlocked">Door: Unlocked</string>
+    <string name="door_unknown">Door: Unknown</string>
+    <string name="turn_on_led">Turn On LED</string>
+    <string name="turn_off_led">Turn Off LED</string>
+    <string name="turn_on_fan">Turn On Fan</string>
+    <string name="turn_off_fan">Turn Off Fan</string>
+    <string name="unlock_door">Unlock Door</string>
+    <string name="lock_door">Lock Door</string>
+    <string name="set_threshold">Set</string>
+    <string name="set_temp_threshold_hint">Set Temp Threshold (°C)</string>
+    <string name="about">About</string>
+    <string name="manual">Manual</string>
+    <string name="contact">Contact</string>
+    <!-- Add more strings as needed -->
+</resources>
